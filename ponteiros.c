@@ -1,10 +1,11 @@
 #include <stdio.h>
 
-int main(void) {
-  int *p;
-  int y;
-  int x=10;
+/* Em conformidade com C23 (ISO/IEC 9899:2024) */
+int main() {
+  int *p = nullptr; // C23: Uso de nullptr
+  int x = 10;
   p = &x;
-  y = *p; 
+  int y = *p;
   printf("Resultado: %d\n", y);
+  return 0;
 }
